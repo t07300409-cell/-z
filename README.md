@@ -20,6 +20,8 @@ npm run dev
 ```
 
 ## Build Windows installer
+
+The Windows installer is built automatically on pushes to `main` and on version tags (`v*`).
 ```bash
 npm install
 npm run dist:win
