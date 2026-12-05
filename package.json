@@ -33,8 +33,7 @@
     "win": {
       "target": [
         "nsis"
-      ],
-      "icon": "assets/nexora.ico"
+      ]
     },
     "nsis": {
       "oneClick": false,
