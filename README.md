@@ -36,3 +36,5 @@ The Mesh page is a UI prototype; it is not a production P2P network. API keys ar
 
 ## License
 MIT
+
+Build workflow cache configuration corrected; Windows build will run on the next push to `main`.
